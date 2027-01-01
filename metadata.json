@@ -1,0 +1,6 @@
+{
+  "name": "PROJECT SKYFORCE",
+  "description": "Realistic 3D open-world flight simulator with procedural island terrain, dynamic weather, cockpit & chase cameras, and 6-DOF aerodynamic flight physics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
